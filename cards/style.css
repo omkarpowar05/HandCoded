@@ -1,0 +1,48 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+head,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+    
+
+.A{
+    height: 250px;
+    width: 200px;
+   border: 3px solid black;
+   background-color: aqua;
+   position: absolute;
+   
+   
+   
+}
+#a:hover{
+    transform: translateX(-500px);
+    background-color: chartreuse;
+}
+#b:hover{
+    transform: translateX(-500px);
+    background-color: chartreuse;
+}
+#c:hover{
+    transform: translateX(-500px);
+    background-color: chartreuse;
+}
+#b{
+   transform: rotate(15deg);
+}
+#c{
+    transform: rotate(-15deg);
+}
