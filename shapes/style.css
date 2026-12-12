@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+head,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+.A{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin-left: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#R:hover{ background-color: rgb(255, 0, 0);}
+#G:hover{ background-color: green;}
+#B:hover{ background-color: black;}
+#G{
+    margin-top: 3px;
+    border-radius: 50%;
+}
+#R h1{ color:aqua;}
+#G h1{ color:aqua;}
+#B h1{ color:aqua;}
